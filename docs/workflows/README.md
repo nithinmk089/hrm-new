@@ -8,6 +8,8 @@ This folder defines end-to-end business and operational workflows for the HRMS p
 |---|---|
 | [Platform and access workflows](./PLATFORM-AND-ACCESS-WORKFLOWS.md) | Tenant/company onboarding, identity, membership, roles, permissions, login context and access revocation |
 | [Company and employee workflows](./COMPANY-EMPLOYEE-WORKFLOWS.md) | Company setup, organization masters, working week, holidays, employee lifecycle and user mapping |
+| [Employee-specific workflows](./EMPLOYEE-SPECIFIC-WORKFLOWS.md) | Employee self-service, profile changes, documents, leave, timesheets, manager changes, schedules, assets, exit clearance and rehire |
+| [Custom role and permission workflows](./CUSTOM-ROLE-AND-PERMISSION-WORKFLOWS.md) | Custom role creation, permission catalogue, role edits, assignment, revocation, retirement, access simulation and emergency access |
 | [Leave management workflows](./LEAVE-MANAGEMENT-WORKFLOWS.md) | Policy setup, balance provisioning, leave application, approval, cancellation, adjustment and reconciliation |
 | [Timesheet workflows](./TIMESHEET-WORKFLOWS.md) | Period configuration, entry, submission, approval, rejection, correction and reporting |
 | [Cross-module and operational workflows](./CROSS-MODULE-AND-OPERATIONS-WORKFLOWS.md) | Notifications, audit, exceptions, data lifecycle, support and release operations |
